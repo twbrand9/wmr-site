@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Willibrand Maritime & Rail</title>
+  <meta
+    name="description"
+    content="Direct transportation asset leasing focused on practical, lease-ready marine and rail assets."
+  />
+  <style>
+    :root {
+      --bg: #e9e3d7;
+      --bg-2: #d8d1c4;
+      --panel: rgba(255, 255, 255, 0.45);
+      --text: #2f2c27;
+      --muted: #6d675f;
+      --line: #c9c1b4;
+      --accent: #3f3a34;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 72px 28px 80px;
+    }
+
+    .logo {
+      width: 250px;
+      max-width: 100%;
+      display: block;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      line-height: 1.08;
+      font-weight: 400;
+      margin: 0 0 56px;
+      max-width: 780px;
+    }
+
+    .section-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      font-weight: 400;
+      margin: 0 0 34px;
+      max-width: 760px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 76px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 20px;
+      backdrop-filter: blur(4px);
+    }
+
+    .card h3 {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      margin: 0 0 10px;
+      color: var(--accent);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .contact {
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      font-weight: 400;
+      margin: 0 0 18px;
+      max-width: 760px;
+    }
+
+    .contact-copy {
+      margin: 0 0 18px;
+      font-size: 18px;
+      line-height: 1.65;
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    .email {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 800px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .wrap {
+        padding-top: 52px;
+      }
+
+      .logo {
+        width: 220px;
+      }
+
+      h1 {
+        margin-bottom: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img
+      class="logo"
+      src="https://wmr-image.carrd.co/assets/images/image01.png?v=f1df1357"
+      alt="Willibrand Maritime & Rail"
+    />
+
+    <div class="eyebrow">Direct Transportation Asset Leasing</div>
+
+    <h1>Long-term capital for essential transportation assets.</h1>
+
+    <div class="section-label">Investment Focus</div>
+    <div class="section-title">
+      Focused on practical, lease-ready transportation assets.
+    </div>
+
+    <section class="grid" aria-label="Investment focus areas">
+      <article class="card">
+        <h3>Rail</h3>
+        <p>Locomotive leasing and sale-leasebacks.</p>
+      </article>
+
+      <article class="card">
+        <h3>Marine</h3>
+        <p>Marine equipment and transportation assets.</p>
+      </article>
+
+      <article class="card">
+        <h3>Approach</h3>
+        <p>Direct, flexible, and relationship-driven.</p>
+      </article>
+    </section>
+
+    <section class="contact">
+      <div class="contact-title">
+        Discuss an acquisition, sale-leaseback, or leasing opportunity.
+      </div>
+      <p class="contact-copy">
+        For inquiries regarding locomotives, marine equipment, or transportation
+        asset transactions, please get in touch.
+      </p>
+      <a class="email" href="mailto:tyler@willibrandmr.com">
+        tyler@willibrandmr.com
+      </a>
+    </section>
+  </main>
+</body>
+</html>
