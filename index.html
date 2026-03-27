@@ -6,29 +6,25 @@
   <title>Willibrand Maritime & Rail</title>
   <meta
     name="description"
-    content="Direct transportation asset leasing focused on practical, lease-ready marine and rail assets."
+    content="Direct leasing of marine and rail equipment for operators across the U.S."
   />
   <style>
     :root {
-      --bg: #e9e3d7;
-      --bg-2: #d8d1c4;
-      --panel: rgba(255, 255, 255, 0.45);
-      --text: #2f2c27;
-      --muted: #6d675f;
-      --line: #c9c1b4;
-      --accent: #3f3a34;
+      --bg: #F2F3F5;
+      --bg-2: #E4E6EA;
+      --panel: rgba(255, 255, 255, 0.65);
+      --text: #2C2C2C;
+      --muted: #6F7378;
+      --line: #D1D5DB;
+      --accent: #1F2933;
     }
 
     * {
       box-sizing: border-box;
     }
 
-    html, body {
-      margin: 0;
-      padding: 0;
-    }
-
     body {
+      margin: 0;
       font-family: Georgia, "Times New Roman", serif;
       color: var(--text);
       background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
@@ -42,170 +38,208 @@
     }
 
     .logo {
-      width: 250px;
-      max-width: 100%;
-      display: block;
+      width: 220px;
       margin-bottom: 28px;
     }
 
     .eyebrow {
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, sans-serif;
       font-size: 12px;
       letter-spacing: 0.26em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     h1 {
-      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
       line-height: 1.08;
       font-weight: 400;
-      margin: 0 0 56px;
+      margin-bottom: 28px;
       max-width: 780px;
     }
 
+    .subline {
+      font-size: 18px;
+      color: var(--muted);
+      margin-bottom: 22px;
+      max-width: 680px;
+    }
+
+    .cta {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      margin-bottom: 60px;
+    }
+
+    .cta strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+
     .section-label {
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, sans-serif;
       font-size: 12px;
       letter-spacing: 0.26em;
       text-transform: uppercase;
       color: var(--muted);
-      margin: 0 0 14px;
+      margin-bottom: 14px;
     }
 
     .section-title {
-      font-size: clamp(1.6rem, 3vw, 2.3rem);
-      line-height: 1.2;
-      font-weight: 400;
-      margin: 0 0 34px;
-      max-width: 760px;
+      font-size: 26px;
+      margin-bottom: 34px;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
-      margin-bottom: 76px;
+      margin-bottom: 60px;
     }
 
     .card {
       background: var(--panel);
       border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 22px 20px;
-      backdrop-filter: blur(4px);
+      border-radius: 14px;
+      padding: 20px;
     }
 
     .card h3 {
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, sans-serif;
       font-size: 15px;
-      letter-spacing: 0.02em;
-      margin: 0 0 10px;
-      color: var(--accent);
+      margin-bottom: 10px;
     }
 
     .card p {
       margin: 0;
       font-size: 17px;
-      line-height: 1.55;
+      line-height: 1.5;
+    }
+
+    /* NEW SECTION */
+    .situations {
+      margin-bottom: 70px;
+    }
+
+    .situations ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .situations li {
+      margin-bottom: 10px;
+      font-size: 17px;
       color: var(--text);
     }
 
     .contact {
-      padding-top: 10px;
       border-top: 1px solid var(--line);
+      padding-top: 30px;
     }
 
     .contact-title {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      line-height: 1.2;
-      font-weight: 400;
-      margin: 0 0 18px;
-      max-width: 760px;
+      font-size: 26px;
+      margin-bottom: 18px;
     }
 
     .contact-copy {
-      margin: 0 0 18px;
-      font-size: 18px;
-      line-height: 1.65;
       color: var(--muted);
-      max-width: 760px;
+      margin-bottom: 18px;
     }
 
     .email {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 17px;
-      color: var(--accent);
+      font-family: Arial, sans-serif;
       text-decoration: underline;
-      text-underline-offset: 3px;
+      color: var(--accent);
     }
 
     @media (max-width: 800px) {
       .grid {
         grid-template-columns: 1fr;
       }
-
-      .wrap {
-        padding-top: 52px;
-      }
-
-      .logo {
-        width: 220px;
-      }
-
-      h1 {
-        margin-bottom: 44px;
-      }
     }
   </style>
 </head>
+
 <body>
   <main class="wrap">
+
     <img
       class="logo"
       src="https://wmr-image.carrd.co/assets/images/image01.png?v=f1df1357"
       alt="Willibrand Maritime & Rail"
     />
 
-    <div class="eyebrow">Direct Transportation Asset Leasing</div>
+    <div class="eyebrow">
+      Direct Transportation Asset Leasing
+    </div>
 
-    <h1>Long-term capital for essential transportation assets.</h1>
+    <h1>
+      Practical, lease-ready marine and rail assets.
+    </h1>
+
+    <div class="subline">
+      We acquire and lease essential marine and rail equipment to operators across the U.S.
+    </div>
+
+    <div class="cta">
+      <strong>Have an equipment need? Let’s talk.</strong>
+      tyler@willibrandmr.com
+    </div>
 
     <div class="section-label">Investment Focus</div>
+
     <div class="section-title">
       Focused on practical, lease-ready transportation assets.
     </div>
 
-    <section class="grid" aria-label="Investment focus areas">
-      <article class="card">
+    <section class="grid">
+
+      <div class="card">
         <h3>Rail</h3>
-        <p>Locomotive leasing and sale-leasebacks.</p>
-      </article>
+        <p>Locomotive leasing and sale-leaseback transactions.</p>
+      </div>
 
-      <article class="card">
+      <div class="card">
         <h3>Marine</h3>
-        <p>Marine equipment and transportation assets.</p>
-      </article>
+        <p>Barges, workboats, and related marine equipment.</p>
+      </div>
 
-      <article class="card">
+      <div class="card">
         <h3>Approach</h3>
-        <p>Direct, flexible, and relationship-driven.</p>
-      </article>
+        <p>Direct ownership with flexible lease structures.</p>
+      </div>
+
+    </section>
+
+    <!-- NEW SECTION -->
+    <section class="situations">
+      <div class="section-label">Situations We Support</div>
+      <ul>
+        <li>Equipment shortages or growth needs</li>
+        <li>Sale-leasebacks to unlock capital</li>
+        <li>Replacement of aging or unreliable units</li>
+        <li>Acquisition or transition-related equipment needs</li>
+        <li>Supplemental capacity for seasonal or project demand</li>
+      </ul>
     </section>
 
     <section class="contact">
       <div class="contact-title">
         Discuss an acquisition, sale-leaseback, or leasing opportunity.
       </div>
-      <p class="contact-copy">
-        For inquiries regarding locomotives, marine equipment, or transportation
-        asset transactions, please get in touch.
-      </p>
+
+      <div class="contact-copy">
+        For inquiries regarding locomotives, marine equipment, or transportation asset transactions, please get in touch.
+      </div>
+
       <a class="email" href="mailto:tyler@willibrandmr.com">
         tyler@willibrandmr.com
       </a>
     </section>
+
   </main>
 </body>
 </html>
